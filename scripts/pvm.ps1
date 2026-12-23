@@ -123,7 +123,7 @@ function Get-VSVersion {
         '7.0' = 'VC14'; '7.1' = 'VC14'
         '7.2' = 'VC15'; '7.3' = 'VC15'; '7.4' = 'vc15'
         '8.0' = 'vs16'; '8.1' = 'vs16'; '8.2' = 'vs16'; '8.3' = 'vs16'
-        '8.4' = 'vs17'; '8.5' = 'vs17'
+        '8.4' = 'vs17'; '8.5' = 'vs17'; '8.6' = 'vs18'
     }
     if ($map.ContainsKey($MajorMinor)) { return $map[$MajorMinor] }
     throw "Unsupported PHP series: $MajorMinor"
